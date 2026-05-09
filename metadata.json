@@ -1,0 +1,8 @@
+{
+  "name": "AB CAB SURAT - Luxury 3D Cab Service",
+  "description": "Premium 3D ride-booking platform for AB CAB SURAT. Experience futuristic luxury transportation with cinematic UI, immersive 3D car models, and advanced automotive aesthetics in Surat.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
